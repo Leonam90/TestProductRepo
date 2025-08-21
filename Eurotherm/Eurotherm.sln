@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eurotherm.SecMan.Data", "Eurotherm.SecMan.Data\Eurotherm.SecMan.Data.csproj", "{EEF711C5-0977-4231-A134-1EA0DA0EF8DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eurotherm.SecMan.BL", "Eurotherm.SecMan.BL\Eurotherm.SecMan.BL.csproj", "{155F8E8E-B630-480C-90CF-A72B022FF8C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eurotherm.SecMan.Interfaces", "Eurotherm.SecMan.Interfaces\Eurotherm.SecMan.Interfaces.csproj", "{DDC0652D-233D-4B75-9360-C7278D740F23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eurotherm.SecMan.Model", "Eurotherm.SecMan.Model\Eurotherm.SecMan.Model.csproj", "{820541D4-CCF9-4650-A482-3E8EDCA3DA3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eurotherm.UserAccessManagement", "Eurotherm.UserAccessManagement\Eurotherm.UserAccessManagement.csproj", "{036D6435-B8BB-4DDF-868E-FF66320CE72A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEF711C5-0977-4231-A134-1EA0DA0EF8DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEF711C5-0977-4231-A134-1EA0DA0EF8DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEF711C5-0977-4231-A134-1EA0DA0EF8DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEF711C5-0977-4231-A134-1EA0DA0EF8DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{155F8E8E-B630-480C-90CF-A72B022FF8C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{155F8E8E-B630-480C-90CF-A72B022FF8C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{155F8E8E-B630-480C-90CF-A72B022FF8C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{155F8E8E-B630-480C-90CF-A72B022FF8C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDC0652D-233D-4B75-9360-C7278D740F23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDC0652D-233D-4B75-9360-C7278D740F23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDC0652D-233D-4B75-9360-C7278D740F23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDC0652D-233D-4B75-9360-C7278D740F23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{820541D4-CCF9-4650-A482-3E8EDCA3DA3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{820541D4-CCF9-4650-A482-3E8EDCA3DA3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{820541D4-CCF9-4650-A482-3E8EDCA3DA3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{820541D4-CCF9-4650-A482-3E8EDCA3DA3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{036D6435-B8BB-4DDF-868E-FF66320CE72A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{036D6435-B8BB-4DDF-868E-FF66320CE72A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{036D6435-B8BB-4DDF-868E-FF66320CE72A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{036D6435-B8BB-4DDF-868E-FF66320CE72A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCB98CDB-CC5E-447E-9F56-23AA3F4320A9}
+	EndGlobalSection
+EndGlobal
